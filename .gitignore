@@ -1,0 +1,12 @@
+# 运行时产生的循环状态数据（不该打包分享）
+data/
+state.md
+
+# 产出的报告（按需，默认不提交别人的调研结果）
+reports/
+
+# OS / 编辑器
+.DS_Store
+*.swp
+.idea/
+.vscode/
