@@ -1,6 +1,6 @@
 ---
 name: loopsearch
-description: Loop-engineering product research using Claude's native web search only (no Reddit/Exa API needed). Iteratively adjusts search keywords based on what each round returns, converging when no new pain points appear. Triggered when user says "/loopsearch", "循环调研 XX", "loop research [product]", or pastes a product name.
+description: Loop-engineering product research using Claude's native web search only (no API key needed). Iteratively adjusts search keywords based on what each round returns, converging when no new pain points appear. Triggered when user says "/loopsearch", "循环调研 XX", "loop research [product]", or pastes a product name.
 ---
 
 # /loopsearch — 循环式选品调研(纯原生 web search)
@@ -9,7 +9,7 @@ description: Loop-engineering product research using Claude's native web search 
 
 和固定脚本不同:这是一个**循环**。每搜一轮,你会看结果、判断这个方向还有没有油水、决定下一个关键词搜什么,直到几乎搜不出新痛点为止(收敛即停)。
 
-> 这个 skill 只依赖 Claude 原生的 web search,**不需要 Reddit / Exa 的 API key**。这是它和 `whattosell` 的关键区别。
+> 这个 skill 只依赖 Claude 原生的 web search,**不需要任何 API key**。
 
 ## 目标(可验证)
 
