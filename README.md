@@ -72,7 +72,7 @@ git clone https://github.com/jiniuniu/loopsearch-skill.git .claude/skills/loopse
 - **手动喂**：把 `SKILL.md` 正文整段贴进 Codex，说"按这个流程帮我调研 \<产品\>"。
 - **当项目规则**：把内容放进 Codex 读的 `AGENTS.md`，让它在该项目里默认遵循。
 
-> ⚠️ 唯一的硬依赖是**联网搜索**。Codex 默认环境没有 web search，需要你那边自带联网/搜索能力（比如带 web 的 MCP server 或已开启的 web 功能）才能跑核心循环。本 skill 的设计初衷就是"用 Claude 原生 web search、零配置"，在 Claude 上体验最顺。
+> 唯一的硬依赖是**联网搜索**，而 Codex 本身就支持 web search（开启即可），所以核心循环照样能跑。差别只在加载方式：Claude 能自动识别这个 skill，Codex 需要你手动把工作流喂给它。
 
 ## 前置条件
 
