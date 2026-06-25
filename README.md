@@ -23,7 +23,7 @@
 把这个 skill 放到你的 Claude Code skills 目录:
 
 ```bash
-git clone https://github.com/<your-name>/loopsearch-skill.git ~/.claude/skills/loopsearch
+git clone https://github.com/jiniuniu/loopsearch-skill.git ~/.claude/skills/loopsearch
 ```
 
 或者如果你已经 clone 到别处:
@@ -40,7 +40,7 @@ ln -s "$(pwd)/loopsearch-skill" ~/.claude/skills/loopsearch
 放进某个项目的 `.claude/skills/loopsearch/`，则只在该项目里可用:
 
 ```bash
-git clone https://github.com/<your-name>/loopsearch-skill.git .claude/skills/loopsearch
+git clone https://github.com/jiniuniu/loopsearch-skill.git .claude/skills/loopsearch
 ```
 
 ## 使用
